@@ -1,3 +1,9 @@
+# v1.10.66
+## 12/07/2026
+
+1. [](#improved)
+    * Added the 455 missing Japanese admin translations [#2526](https://github.com/getgrav/grav-plugin-admin/pull/2526)
+
 # v1.10.65
 ## 11/24/2026
 
