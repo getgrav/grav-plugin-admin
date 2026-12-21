@@ -1,3 +1,10 @@
+# v1.10.67
+## 12/21/2026
+
+1. [](#improved)
+    * Added the 899 missing Korean admin translations. Thanks [@baejungsim591](https://github.com/baejungsim591) [#2527](https://github.com/getgrav/grav-plugin-admin/pull/2527)
+    * Completed the Swedish admin translation, and the Swedish forgot-password message no longer shows a stray `%s`. Thanks [@0xNorin](https://github.com/0xNorin) [#2528](https://github.com/getgrav/grav-plugin-admin/pull/2528)
+
 # v1.10.66
 ## 12/07/2026
 
