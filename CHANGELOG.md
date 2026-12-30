@@ -1,3 +1,9 @@
+# v1.10.68
+## 12/30/2026
+
+1. [](#bugfix)
+    * The `tmpl` URL parameter only loads the media picker's file list, on the media page and for a user who is logged in to admin. It no longer selects any other admin template
+
 # v1.10.67
 ## 12/21/2026
 

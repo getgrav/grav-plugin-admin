@@ -352,16 +352,26 @@ class AdminPlugin extends Plugin
     /**
      * [onPageInitialized:0]
      *
+     * The media picker loads more files from `media.json/tmpl:media-list-content`. That is the only
+     * template the `tmpl` parameter selects, only on the media page, so the access rules of that page
+     * apply, and only for a user who is logged in to admin.
+     *
      * @return void
      */
     public function onPageInitialized()
     {
-        $template = $this->uri->param('tmpl');
-        if ($template) {
-            /** @var PageInterface $page */
-            $page = $this->grav['page'];
-            $page->template($template);
+        if (!$this->active || $this->template !== 'media' || $this->uri->param('tmpl') !== 'media-list-content') {
+            return;
         }
+
+        $user = $this->admin->user;
+        if (!$user->authorized || !$user->authorize('admin.login')) {
+            return;
+        }
+
+        /** @var PageInterface $page */
+        $page = $this->grav['page'];
+        $page->template('media-list-content');
     }
 
     /**
