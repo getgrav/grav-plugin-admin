@@ -1,3 +1,9 @@
+# v1.10.69
+## 01/02/2027
+
+1. [](#improved)
+    * Label and help text for Grav 2.2.52's **Read folders by name** setting in the system configuration
+
 # v1.10.68
 ## 12/30/2026
 

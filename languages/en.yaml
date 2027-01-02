@@ -338,6 +338,8 @@ PLUGIN_ADMIN:
   DATE_BASED_PUBLISHING_HELP: "Automatically (un)publish posts based on their date"
   CASCADE_UNPUBLISH_DEFAULT: "Unpublish child pages with their parent"
   CASCADE_UNPUBLISH_DEFAULT_HELP: "When a page is unpublished, by its Published setting or by its dates, every page below it is unpublished as well. This is the default for every page, and a page can turn it on or off with 'Unpublish child pages too' in its Options tab"
+  SORTED_SCAN: "Read folders by name"
+  SORTED_SCAN_HELP: "Category and tag listings, and pages that claim the same URL, then come out the same on every server. Turn it off to use the order of the server's file system, as Grav did before 2.2.52"
   PAGE_IDS: "Page IDs"
   PAGE_IDS_HELP: "Give each page folder a hidden .page-id file with a permanent id when the page is saved, so plugins can follow a page however its folder is renamed or moved. Off by default; plugins that need ids turn them on themselves."
   EVENTS: "Events"
